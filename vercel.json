@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/atlas", "destination": "/atlas/", "permanent": true },
+    { "source": "/animals", "destination": "/animals/", "permanent": true },
+    { "source": "/hanukkah", "destination": "/hanukkah/", "permanent": true }
+  ]
+}
